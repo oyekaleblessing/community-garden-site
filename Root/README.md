@@ -20,3 +20,7 @@ A simple community garden website that provides information about seed distribut
 
 ## Technologies Used
 - HTML5
+
+Live site: https://oyekaleblessing.github.io/community-garden-site/
+
+When this repository is published, the website files included in the deployment become publicly accessible. Do not include passwords, private keys, or sensitive information.
